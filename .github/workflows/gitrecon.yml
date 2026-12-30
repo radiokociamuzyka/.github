@@ -1,0 +1,57 @@
+name: gitrecon watcher
+
+# Once a day gitrecon looks at the public repositories and events of this organization and
+# keeps them as JSON on the branch `data`. GitHub itself forgets events after a while.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gitrecon
+  cancel-in-progress: false
+
+env:
+  # from git: the package called gitrecon on npm is another author's
+  GITRECON: git+https://github.com/Sarverott/gitrecon@v0.8.8
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Collect
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITRECON_DATA: ${{ runner.temp }}/gitrecon
+          ORG: ${{ github.repository_owner }}
+        run: |
+          pipx install "$GITRECON"
+          mkdir -p "$RUNNER_TEMP/collected"
+          gitrecon org-repos "$ORG" --json > "$RUNNER_TEMP/collected/repos.json"
+          gitrecon events "org:$ORG" --json > "$RUNNER_TEMP/collected/events.jsonl"
+
+      - name: Keep
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          kept="$RUNNER_TEMP/kept"
+          if git ls-remote --exit-code origin refs/heads/data > /dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add -B data "$kept" FETCH_HEAD
+          else
+            git worktree add --orphan -b data "$kept"
+          fi
+          python3 scripts/keep.py "$RUNNER_TEMP/collected" "$kept"
+          cd "$kept"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing new"; exit 0
+          fi
+          git commit -m "data: $(date -u +%F)"
+          git push origin data
