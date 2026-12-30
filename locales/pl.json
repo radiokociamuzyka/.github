@@ -1,0 +1,46 @@
+{
+  "language": "Polski",
+  "menu": {
+    "title": "Menu",
+    "close": "zamknij",
+    "theme": "Przełącz między jasnym a ciemnym",
+    "more": "Więcej",
+    "account": "Konto",
+    "home": "Start",
+    "documentation": "Dokumentacja",
+    "about": "O nas",
+    "questboard": "Tablica zadań",
+    "contact": "Kontakt",
+    "issues": "Zgłoś problem",
+    "signup": "Załóż konto",
+    "login": "Zaloguj się"
+  },
+  "figures": {
+    "repositories": "Repozytoria",
+    "own": "Własne",
+    "forks": "Forki",
+    "events": "Zdarzenia w 30 dni"
+  },
+  "repositories": {
+    "title": "Repozytoria",
+    "which": "które repozytoria",
+    "all": "Wszystkie",
+    "own": "Własne",
+    "forks": "Forki",
+    "search": "Szukaj",
+    "none": "Nie ma takiego repozytorium.",
+    "shown": "Pokazane repozytoria: {shown} z {all}",
+    "fork": "fork",
+    "archived": "zarchiwizowane"
+  },
+  "footer": {
+    "by": "autor:",
+    "license": "Licencja:",
+    "source": "kod na GitHubie",
+    "places": "nasze inne miejsca"
+  },
+  "entrance": {
+    "title": "Cześć! Zanim wejdziesz",
+    "yes": ["Okidoki", "Przyjąłem", "Akceptuję"]
+  }
+}
