@@ -1,1 +1,8 @@
 # .github
+What the repositories of [radiokociamuzyka](https://github.com/radiokociamuzyka) share.
+
+| Where | What |
+| --- | --- |
+| `profile/README.md` | the organization's page on GitHub |
+| `.github/workflows/gitrecon.yml` | the watcher: once a day, the organization's public repositories and events by [gitrecon](https://github.com/Sarverott/gitrecon) |
+| branch `data` | what the watcher keeps: `repos.json`, `events/<year>-<month>.jsonl` |
