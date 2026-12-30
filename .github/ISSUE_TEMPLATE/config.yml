@@ -1,0 +1,6 @@
+# used by every repository of the organization that has no forms of its own
+blank_issues_enabled: false
+contact_links:
+  - name: Talk, ideas, questions / Rozmowy, pomysły, pytania
+    url: https://github.com/radiokociamuzyka/radiokociamuzyka.github.io/discussions
+    about: Everything that is not work to do yet / Wszystko, co nie jest jeszcze zadaniem

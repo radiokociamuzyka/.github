@@ -1,0 +1,10 @@
+name: Request / Prośba
+description: Something that should exist / Coś, co powinno powstać
+type: Feature
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What, and what for? / Co i po co?
+    validations:
+      required: true
