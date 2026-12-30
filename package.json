@@ -1,0 +1,9 @@
+{
+  "name": "rkm-public",
+  "version": "0.1.0",
+  "description": "What the repositories of radiokociamuzyka share, as a package",
+  "private": true,
+  "license": "CC-BY-NC-SA-4.0",
+  "repository": "github:radiokociamuzyka/.github",
+  "files": ["locales", "profile"]
+}
