@@ -8,3 +8,4 @@ What the repositories of [radiokociamuzyka](https://github.com/radiokociamuzyka)
 | branch `data` | what the watcher keeps: `repos.json`, `events/<year>-<month>.jsonl` |
 | `package.json` | this repository as an npm package, `"RKM_public": "github:radiokociamuzyka/.github"`; the website installs it so |
 | `locales/` | the words of the website in English and Polish, and the notice of its entrance; a site takes new ones with `npm update RKM_public` |
+| `.github/ISSUE_TEMPLATE/` | the forms for bugs and requests, in every repository without its own |

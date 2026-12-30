@@ -1,0 +1,15 @@
+name: Bug / Błąd
+description: Something does not work / Coś nie działa
+type: Bug
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what should have? / Co się stało, a co powinno?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where? / Gdzie?
+      description: An address, a version, a browser or a system / Adres, wersja, przeglądarka albo system
