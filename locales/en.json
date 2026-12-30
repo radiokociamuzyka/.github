@@ -1,0 +1,46 @@
+{
+  "language": "English",
+  "menu": {
+    "title": "Menu",
+    "close": "close",
+    "theme": "Switch between light and dark",
+    "more": "More",
+    "account": "Account",
+    "home": "Home",
+    "documentation": "Documentation",
+    "about": "About",
+    "questboard": "Questboard",
+    "contact": "Contact",
+    "issues": "Report an issue",
+    "signup": "Sign up",
+    "login": "Log in"
+  },
+  "figures": {
+    "repositories": "Repositories",
+    "own": "Own work",
+    "forks": "Forks",
+    "events": "Events in 30 days"
+  },
+  "repositories": {
+    "title": "Repositories",
+    "which": "which repositories",
+    "all": "All",
+    "own": "Own work",
+    "forks": "Forks",
+    "search": "Search",
+    "none": "No repository like that.",
+    "shown": "{shown} of {all} repositories shown",
+    "fork": "fork",
+    "archived": "archived"
+  },
+  "footer": {
+    "by": "by",
+    "license": "License:",
+    "source": "source on GitHub",
+    "places": "our other places"
+  },
+  "entrance": {
+    "title": "Hello! Before you come in",
+    "yes": ["Okidoki", "Got it", "I accept"]
+  }
+}
